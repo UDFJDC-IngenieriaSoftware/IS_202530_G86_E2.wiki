@@ -49,7 +49,7 @@
 | Apellido | Nombre | Correo |Usuario Github |
 |--------------|--------------|--------------|--------------|
 | Gómez Moyano| Alejandro | alegomezm@udistrital.edu.co | AndroGM-24 |
-| Muñoz Ipus | Laura Daniela | ldmunozi@udistrital.edu.co | lauraDanielaa |
+| Muñoz Ipus | Laura Daniela | ldmunozi@udistrital.edu.co | LauraDanielaa |
 | Sanchez Torres | David  | daesanchezt@udistrital.edu.co  | DavidS127 |
 | Mora Chala  | Edgar Alejandro | eamorac@udistrital.edu.co  | Aletarget |
 | Beltrán Merchán | Johan Sebastián | jsbeltranm@udistrital.edu.co | JohanBltr11 |
