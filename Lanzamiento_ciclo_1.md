@@ -1,6 +1,9 @@
-## Líder: 
+## Líder: Johan Sebastián Beltrán 
 
-## Nombre de la aplicación: Pill Time
+## Nombre de la aplicación: WhatsPill?
+
+## Logo de la aplicación: <img width="1920" height="1080" alt="WhatsPills_logo" src="https://github.com/user-attachments/assets/591bf974-f967-4500-b9a0-63c2f22e59fc" />
+
 
 ## Reglas:
 1. La comunicación oficial será por el grupo de WhatsApp: "Fundamentos Ingeniería Software grupo 2"
