@@ -3,9 +3,7 @@
 ## Nombre de la aplicación: WhatsPill?
 
 ## Logo de la aplicación: 
-
 <img width="666" height="375" alt="WhatsPills_logo" src="https://github.com/user-attachments/assets/6f875ebf-256b-4e16-88e5-3b3c9a85619c" />
-
 
 ## Reglas:
 1. La comunicación oficial será por el grupo de WhatsApp: "Fundamentos Ingeniería Software grupo 2"
@@ -52,6 +50,7 @@
 | Apellido | Nombre | Correo |Usuario Github |
 |--------------|--------------|--------------|--------------|
 | Gómez Moyano| Alejandro | alegomezm@udistrital.edu.co | AndroGM-24 |
+| Muñoz Ipus | Laura Daniela | ldmunozi@udistrital.edu.co | lauraDanielaa |
 | Sanchez Torres | David  | daesanchezt@udistrital.edu.co  | DavidS127 |
 | Mora Chala  | Edgar Alejandro | eamorac@udistrital.edu.co  | Aletarget |
 | Beltrán Merchán | Johan Sebastián | jsbeltranm@udistrital.edu.co | JohanBltr11 |
