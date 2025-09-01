@@ -2,7 +2,9 @@
 
 ## Nombre de la aplicación: WhatsPill?
 
-## Logo de la aplicación: <img width="1920" height="1080" alt="WhatsPills_logo" src="https://github.com/user-attachments/assets/591bf974-f967-4500-b9a0-63c2f22e59fc" />
+## Logo de la aplicación: 
+
+<img width="666" height="375" alt="WhatsPills_logo" src="https://github.com/user-attachments/assets/6f875ebf-256b-4e16-88e5-3b3c9a85619c" />
 
 
 ## Reglas:
