@@ -1,4 +1,4 @@
-## Líder: Johan Sebastián Beltrán 
+## Líder: Johan Sebastián Beltrán Merchán
 
 ## Nombre de la aplicación: WhatsPill?
 
@@ -44,6 +44,12 @@
 * chore: → Para tareas de mantenimiento o cambios menores (ejemplo: actualizar dependencias).
 
 * Ejemplo: chore: actualizar versión de librería axios
+
+12. El respeto a la hora de comunicarse es fundamental.
+13. Se realizarán reuniones semanales los días lunes con una duración de 15 a 30 minutos por la plataforma Microsoft Teams para definir las tareas que se asignarán en la semana.
+14. Si un integrante del equipo no se presenta a las reuniones semanales, se le hará un llamado de atención a causa de "inasistencia a reuniones" por escrito mediante WhatsApp. 5 llamados de atención constituyen la reevaluación de la continuidad del integrante dentro del equipo.
+15. Cada integrante debe cumplir como mínimo con el 80% de sus tareas semanales, en caso de no cumplir con sus responsabilidades y no informar a tiempo de la necesidad de ayuda, la tarea se acumula en su tablero, se le asignará una tarea de más la siguiente semana y tendrá un llamado de atención a causa de "incumplimiento de sus deberes" por escrito mediante WhatsApp. 3 llamados de atención constituyen diálogo directo con el docente para evaluar la continuidad en el equipo.
+16. Si el integrante del grupo cumple entre el 100% y el 80% de sus tareas, las tareas restantes seguirán en su tablero para la siguiente semana sin sanción alguna.
 
 
 | Apellido | Nombre | Correo |Usuario Github |
