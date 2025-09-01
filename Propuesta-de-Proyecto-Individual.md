@@ -13,3 +13,7 @@
 ## Estudiante: Johan Sebastián Beltrán Merchán
 ## Código: 20222020019
 ### Presentacion: https://udistritaleduco-my.sharepoint.com/:p:/g/personal/jsbeltranm_udistrital_edu_co/EWvVg_YwcWlHmjluJtP80gwBpBoLiNPKk3E7Vqrnd-kKNg?e=LaU7WX
+
+## Estudiante: Laura Daniela Muñoz Ipus 
+## Código: 20221020022
+## Presentación: https://www.canva.com/design/DAGxrw32aMo/tLPb79Kz898GqMuwE4SE8g/edit?utm_content=DAGxrw32aMo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
