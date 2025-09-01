@@ -16,5 +16,5 @@
 |--------------|--------------|--------------|--------------|
 | Gómez Moyano| Alejandro | alegomezm@udistrital.edu.co | AndroGM-24 |
 | Sanchez Torres | David  | daesanchezt@udistrital.edu.co  | DavidS127 |
-|   |   |   |  |
+| Mora Chala  | Edgar Alejandro | eamorac@udistrital.edu.co  | Aletarget |
 |   |   |   |  |
