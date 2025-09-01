@@ -2,8 +2,7 @@
 
 ## Nombre de la aplicación: WhatsPill?
 
-## Logo de la aplicación: 
-<img width="666" height="375" alt="WhatsPills_logo" src="https://github.com/user-attachments/assets/6f875ebf-256b-4e16-88e5-3b3c9a85619c" />
+## Logo de la aplicación: <img width="666" height="375" alt="WhatsPills_logo" src="https://github.com/user-attachments/assets/6f875ebf-256b-4e16-88e5-3b3c9a85619c" />
 
 ## Reglas:
 1. La comunicación oficial será por el grupo de WhatsApp: "Fundamentos Ingeniería Software grupo 2"
