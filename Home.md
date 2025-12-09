@@ -5,4 +5,4 @@
 4. [[PMP WhatsPills?|PMP Equipo 2]]
 5. [[SRS WhatsPills?|SRS Equipo 2]]
 6. [[SDD WhatsPills?|SDD Equipo 2]]
-7. [[Calidad|Calidad del Software]]
+7. [[Calidad del Software|Calidad del Software]]
