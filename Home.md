@@ -20,7 +20,7 @@
 ---
 
 ## 2. 🚀 Lanzamiento
-- 👉 [Lanzamiento Ciclo 1](./Lanzamiento%20Ciclo%201)
+- 👉 [Lanzamiento Ciclo 1](./Lanzamiento_Ciclo_1)
 
 ---
 
