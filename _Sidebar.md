@@ -8,26 +8,26 @@
 ---
 
 ## 📄 Propuestas
-- [Propuesta Individual](./01%20-%20Propuestas/Propuesta%20Individual)
-- [Propuesta Consolidada](./01%20-%20Propuestas/Propuesta%20Consolidada)
+- [Propuesta Individual](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E2/wiki/01-‐-Propuestas-Propuesta-Individual)
+- [Propuesta Consolidada](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E2/wiki/01-‐-Propuestas-Propuesta-Consolidada)
 
 ---
 
 ## 🚀 Lanzamiento
-- [Ciclo 1](./02%20-%20Lanzamiento/Ciclo%201)
+- [Ciclo 1](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E2/wiki/02-‐-Lanzamiento-Ciclo-1)
 
 ---
 
 ## 🛠 Documentos Técnicos
-- [PMP WhatsPills](./03%20-%20Documentos%20Técnicos/PMP%20WhatsPills)
-- [SRS WhatsPills](./03%20-%20Documentos%20Técnicos/SRS%20WhatsPills)
-- [SDD WhatsPills](./03%20-%20Documentos%20Técnicos/SDD%20WhatsPills)
-- [PGS WhatsPills](./03%20-%20Documentos%20Técnicos/PGS%20WhatsPills)  
+- [PMP WhatsPills](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E2/wiki/03-‐-Documentos-Técnicos-PMP-WhatsPills)
+- [SRS WhatsPills](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E2/wiki/03-‐-Documentos-Técnicos-SRS-WhatsPills)
+- [SDD WhatsPills](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E2/wiki/03-‐-Documentos-Técnicos-SDD-WhatsPills)
+- [PGS WhatsPills](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E2/wiki/03-‐-Documentos-Técnicos-PGS-WhatsPills)  
 
 ---
 
 ## ⭐ Calidad del Software
-- [Métricas y Calidad](./04%20-%20Calidad/Métricas%20del%20Software)
+- [Métricas y Calidad](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E2/wiki/04-‐-Calidad-Métricas-del-Software)
 
 ---
 
