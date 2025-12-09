@@ -70,5 +70,5 @@ En general, las métricas reflejan un proyecto:
 
 ---
 
-<img width="1402" height="634" alt="image" src="https://github.com/user-attachments/assets/85a40363-469b-4385-ac0d-f57570f76acd" />
+<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/85a40363-469b-4385-ac0d-f57570f76acd" />
 
