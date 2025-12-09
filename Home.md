@@ -25,7 +25,7 @@
 ---
 
 ## 3. 📘 Documentos del Proyecto
-- 👉 [PMP WhatsPills?](./PMP%20WhatsPills%3F)
+- 👉 [PMP WhatsPills?](./PMP Equipo 2)
 - 👉 [SRS WhatsPills?](./SRS%20WhatsPills%3F)
 - 👉 [SDD WhatsPills?](./SDD%20WhatsPills%3F)
 
