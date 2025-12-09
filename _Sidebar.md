@@ -31,6 +31,11 @@
 
 ---
 
+## 🎬 Multimedia
+- [Video Promocional](https://github.com/UDFJDC-IngenieriaSoftware/IS_202530_G86_E2/wiki/05-‐-Multimedia-Video-Promocional)
+
+---
+
 ## 👥 Equipo
 - Edgar Alejandro Mora Chala
 - David Esteban Sanchez Torres
