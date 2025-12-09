@@ -6,3 +6,7 @@
          alt="Video Promocional" width="700">
   </a>
 </p>
+
+<p align="center">
+  <strong>Haz clic en la imagen para ver el video en YouTube</strong>
+</p>
